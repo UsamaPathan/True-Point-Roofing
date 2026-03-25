@@ -1,5 +1,9 @@
 # Getting Started with Create React App
-
+# install all these libraries first
+# npm install node
+# npm install react-router-dom
+# npm install swiper
+# npm install react-icons
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
